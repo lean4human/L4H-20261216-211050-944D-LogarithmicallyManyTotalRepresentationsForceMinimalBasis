@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-211050-944D-LogarithmicallyManyTotalRepresentationsForceMinimalBasis",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4f7dc49f758b31c70600449939a701293178333c9fbbb8349979224d91ca7454",
+      "source": {
+        "revision": "95a2b8fe7aa2366ba4895cfb70f7b337cff30d52",
+        "path": "README.md",
+        "sha256": "0cd7508c77030793c0e753f97ad1b67b1040a69cf6ea3a1ee138f3c909a7cc03",
+        "authors": [
+          "Paul Erdős",
+          "Melvyn B. Nathanson"
+        ],
+        "locator": "Thomas F. Bloom, Erdős Problem 870. Problem 870, main statement, including the parenthesis that defines the total representation count using at most the given number of summands.",
+        "prior_credit": "Thomas F. Bloom records the indexed wording of Erdős and Nathanson’s question. David Corneliu Turturean answers that wording negatively in Theorem 1.1 of his June 2026 paper and formalizes the result as Erdos870.erdos_870."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $k\\ge 3$, does there exist a real constant $c=c(k)>0$ such that every additive basis $A\\subseteq\\mathbb{Z}_{>0}$ of order $k$ with $R_{A,k}(n)\\ge c\\log n$ for all sufficiently large $n$ contains a minimal additive basis of order $k$?",
+          "title": "Logarithmic bounds on total representations and minimal additive bases (Erdős Problem 870)",
+          "value": "The formal target makes the order-dependent constant uniform over all bases of that order and counts every admissible multiset of summands once. This lets a verification of the assertion or its negation answer the indexed question directly."
+        },
+        "zh": {
+          "statement": "对每个整数 $k\\ge 3$，是否存在实常数 $c=c(k)>0$，使得任意 $k$ 阶加法基 $A\\subseteq\\mathbb{Z}_{>0}$，只要对所有充分大的 $n$ 都有 $R_{A,k}(n)\\ge c\\log n$，就必含一个 $k$ 阶极小加法基？",
+          "title": "总表示数的对数下界与极小加法基（Erdős 第 870 题）",
+          "value": "形式化目标把常数固定在阶数上，要求同阶的所有加法基共用该常数，并把每个符合条件的加数多重集计一次。验证该命题或其否定即可直接回答索引中的问题。"
+        }
+      }
+    }
+  }
 }
